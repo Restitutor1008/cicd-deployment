@@ -25,7 +25,7 @@ spec:
           readinessProbe:
             httpGet:
               path: /
-              port: 8080
+              port: 9999
             initialDelaySeconds: 5
             periodSeconds: 10
             timeoutSeconds: 2
