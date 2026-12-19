@@ -19,6 +19,6 @@ spec:
     spec:
       containers:
         - name: cicd-app
-          image: restitutor1008/cicd-practice:12
+          image: restitutor1008/cicd-practice:13
           ports:
             - containerPort: 8080
